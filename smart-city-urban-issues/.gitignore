@@ -1,0 +1,16 @@
+cd C:\Users\pc\Documents\IDIA\Sécurité\mini_projet\smart-city-urban-issues
+
+@'
+node_modules/
+dist/
+build/
+cache/
+artifacts/
+coverage/
+typechain-types/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Path .\.gitignore -Encoding utf8

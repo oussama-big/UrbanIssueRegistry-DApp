@@ -1,0 +1,7 @@
+﻿issueId,issueType,location,description,reportDate,priority,reportedBy,assignedTo,status
+CITY-2026-030,StreetLight,Avenue Pasteur,Flickering LED pole near park entrance,2026-11-23,High,Citizen10,,Reported
+CITY-2026-031,WaterLeak,Rue Moulay Ismail,Pressurized water pipe leak on sidewalk,2026-11-23,Critical,Citizen11,UrbanTeam02,Assigned
+CITY-2026-032,WasteManagement,Avenue d'Espagne,Overflowing public bins near intersection,2026-11-23,Low,Citizen12,,Reported
+CITY-2026-002,Pothole,Boulevard Zerktouni,Duplicate existing issue ID test,2026-11-23,Medium,Citizen02,,Reported
+CITY-2026-030,StreetLight,Avenue Pasteur,Duplicate ID inside the same CSV file,2026-11-23,High,Citizen10,,Reported
+CITY-2026-033,RoadDamage,Avenue des FAR,,2026-11-23,High,Citizen13,,Reported
