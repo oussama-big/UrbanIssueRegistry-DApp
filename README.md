@@ -15,13 +15,13 @@ Application décentralisée (DApp) permettant la déclaration, l'affectation, le
 ## Captures d'écran
 
 ### Interface principale & création d'un signalement
-![Dashboard UrbanIssueRegistry](docs/images/dashboard.png)
+![Dashboard UrbanIssueRegistry](docs/images/dashboard.png.png)
 
 ### Contrôle du cycle de vie & gestion des erreurs
-![Validation cycle de vie](docs/images/lifecycle.png)
+![Validation cycle de vie](docs/images/lifecycle.png.png)
 
 ### Import par lot Excel / CSV
-![Import CSV](docs/images/csv-import.png)
+![Import CSV](docs/images/csv-import.png.png)
 
 ## Démarrage rapide
 
