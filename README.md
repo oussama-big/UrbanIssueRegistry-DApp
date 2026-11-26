@@ -12,6 +12,14 @@ Application décentralisée (DApp) permettant la déclaration, l'affectation, le
 
 <!-- Remplace cette ligne en glissant-déposant ton fichier .mp4 directement dans l'éditeur GitHub -->
 
+
+
+
+
+
+
+
+
 ## Captures d'écran
 
 ### Interface principale & création d'un signalement
